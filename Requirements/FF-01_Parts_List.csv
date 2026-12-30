@@ -1,0 +1,24 @@
+Assembly,Part,Quantity,Notes
+Hull,Nose and forward hull,1,Printed; nose integrated or separate
+Hull,Rear hull,1,Printed
+Hull,Access hatch,1,Printed
+Wing,Wing panel,8,Four per side; 125 mm each
+Wing,Aileron,2,One per side; split if needed
+Wing,Wing spar,1,Carbon tube or equivalent; sizing provisional
+Tail,Tail boom,2,Carbon tube or equivalent
+Tail,Horizontal stabilizer half,2,Printed
+Tail,Elevator half,2,Printed
+Tail,Vertical stabilizer,2,Printed; one per boom
+Tail,Rudder,2,Printed; one per fin
+Propulsion,Motor mount,1,Printed prototype; final material TBD
+Propulsion,Brushless motor,1,TBD
+Propulsion,Propeller,1,TBD; pusher-compatible
+Propulsion,ESC,1,TBD
+Electrical,Battery,1,TBD
+Electrical,RC receiver,1,TBD
+Electrical,Servo,5,"Two aileron, one elevator, two rudder"
+Electrical,FPV camera,1,Existing or TBD
+Electrical,Analog video transmitter and antenna,1,TBD
+Hardware,"Control horn, linkage and hinge set",5,One per servo; elevator halves mechanically linked
+Hardware,Fasteners and connectors,1,Assorted; TBD
+Hardware,Wing and boom mounting hardware,1,Assorted; TBD
